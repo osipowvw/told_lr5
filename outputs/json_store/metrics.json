@@ -1,0 +1,149 @@
+{
+  "journal_number": 21,
+  "source_variant_formula": "(21 % 3) + 1 = 1",
+  "source_variant": "open REST API: DummyJSON posts",
+  "classifier_variant_formula": "(21 % 4) + 1 = 2",
+  "classifier_variant": "Random Forest",
+  "actual_source": "fallback",
+  "storage": "JSON document store",
+  "documents_total": 144,
+  "train_total": 108,
+  "test_total": 36,
+  "class_distribution": {
+    "travel": 24,
+    "health": 24,
+    "books": 24,
+    "history": 24,
+    "technology": 24,
+    "nature": 24
+  },
+  "cluster_count": 6,
+  "metrics_before_optimization": {
+    "accuracy": 1.0,
+    "precision_macro": 1.0,
+    "recall_macro": 1.0,
+    "f1_macro": 1.0,
+    "precision_weighted": 1.0,
+    "recall_weighted": 1.0,
+    "f1_weighted": 1.0,
+    "classification_report": {
+      "books": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 6.0
+      },
+      "health": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 6.0
+      },
+      "history": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 6.0
+      },
+      "nature": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 6.0
+      },
+      "technology": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 6.0
+      },
+      "travel": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 6.0
+      },
+      "accuracy": 1.0,
+      "macro avg": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 36.0
+      },
+      "weighted avg": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 36.0
+      }
+    }
+  },
+  "metrics_after_optimization": {
+    "accuracy": 1.0,
+    "precision_macro": 1.0,
+    "recall_macro": 1.0,
+    "f1_macro": 1.0,
+    "precision_weighted": 1.0,
+    "recall_weighted": 1.0,
+    "f1_weighted": 1.0,
+    "classification_report": {
+      "books": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 6.0
+      },
+      "health": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 6.0
+      },
+      "history": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 6.0
+      },
+      "nature": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 6.0
+      },
+      "technology": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 6.0
+      },
+      "travel": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 6.0
+      },
+      "accuracy": 1.0,
+      "macro avg": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 36.0
+      },
+      "weighted avg": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 36.0
+      }
+    }
+  },
+  "visualizations": {
+    "clusters_before": "/mnt/data/tobd_km5_rf_project/outputs/clusters_before.png",
+    "clusters_after": "/mnt/data/tobd_km5_rf_project/outputs/clusters_after.png",
+    "confusion_before": "/mnt/data/tobd_km5_rf_project/outputs/confusion_before.png",
+    "confusion_after": "/mnt/data/tobd_km5_rf_project/outputs/confusion_after.png",
+    "metrics_comparison": "/mnt/data/tobd_km5_rf_project/outputs/metrics_comparison.png"
+  },
+  "quality_improvement_proposal": "Increase labeled data volume, merge rare classes, add bigram TF-IDF features, tune Random Forest hyperparameters, and compare with linear SVM or transformer embeddings for short text."
+}
